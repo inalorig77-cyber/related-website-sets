@@ -32,3 +32,4 @@ The following is a description of the contents of this repository:
 * Reference files like 
 [effective_tld_names.dat](https://github.com/GoogleChrome/first-party-sets/blob/main/effective_tld_names.dat) 
 and [ICANN_domains](https://github.com/GoogleChrome/first-party-sets/blob/main/ICANN_domains)
+
